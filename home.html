@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speda - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="brand">Speda</a>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="tambah.html">Tambah Mahasiswa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container main-content">
+        <h1>Daftar Mahasiswa</h1>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Cari Nama Mahasiswa...">
+            <button>Cari</button>
+        </div>
+
+        <table>
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>NIM</th>
+            <th>Nama</th>
+            <th>Jenis Kelamin</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="studentTableBody">
+    </tbody>
+</table>x
+        </table>
+    </div>
+
+    <div id="deleteModal" class="modal">
+        <div class="modal-content">
+            <h2>Hapus Data</h2>
+            <p>Apakah anda yakin menghapus data mahasiswa ini?</p>
+            <div class="modal-actions">
+                <button id="confirmDelete" class="btn btn-delete">Hapus</button>
+                <button id="cancelDelete" class="btn btn-secondary">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
